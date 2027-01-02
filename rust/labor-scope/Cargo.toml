@@ -1,6 +1,6 @@
 [package]
 name = "labor-scope"
-version = "2.0.0-beta.1"
+version = "2.0.0-beta.2"
 edition = "2024"
 description = "Shows and records the channels of a Labor Scope on the computer"
 license = "MIT"

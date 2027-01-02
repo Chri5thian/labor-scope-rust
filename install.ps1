@@ -1,6 +1,6 @@
 # Installs or updates labor-scope for the current user, on Windows:
 #   irm https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.ps1 | iex
-# $env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.1' takes that version.
+# $env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.2' takes that version.
 & {
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'

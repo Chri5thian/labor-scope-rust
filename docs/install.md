@@ -4,7 +4,7 @@ This installs the computer program: the window, the terminal view, the command l
 [the plugin for music programs](plugin.md). It changes nothing on the Scope. The Python library is not in it: see [Python](#python). For
 your own program in Rust, see [the Rust packages](rust.md#install).
 
-**The first version is a beta: see [the beta](#the-beta).** What this page says about the newest release, and about the
+**For now there is only a beta: see [the beta](#the-beta).** What this page says about the newest release, and about the
 packages for `apt-get`, `dnf`, `pacman`, Python and Rust, works from the final 2.0 on.
 
 | System | With a file | In a terminal |
@@ -22,18 +22,18 @@ programs are not signed, as that costs money every year. So Windows and macOS wa
 
 ## The beta
 
-`v2.0.0-beta.1` is complete, but few people have used it yet. Take a file for your system from
-[its page](https://github.com/Chri5thian/labor-scope-firmware/releases/tag/v2.0.0-beta.1) and follow the steps for your system below. Or use one
+`v2.0.0-beta.2` is complete, but few people have used it yet. Take a file for your system from
+[its page](https://github.com/Chri5thian/labor-scope-firmware/releases/tag/v2.0.0-beta.2) and follow the steps for your system below. Or use one
 command in a terminal. On Windows, in PowerShell:
 
 ```powershell
-$env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.1'; irm https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.ps1 | iex
+$env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.2'; irm https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.ps1 | iex
 ```
 
 On macOS and every Linux:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.sh | LABOR_SCOPE_VERSION=v2.0.0-beta.1 sh
+curl -fsSL https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.sh | LABOR_SCOPE_VERSION=v2.0.0-beta.2 sh
 ```
 
 On Debian and Ubuntu the `.deb` is better: that also puts it in the menu, and lets you open the port of the Scope.
@@ -192,13 +192,13 @@ another one:
 
 | System | File |
 |---|---|
-| Windows | `labor_scope-2.0.0b1-cp310-abi3-win_amd64.whl` |
-| macOS with Apple silicon | `labor_scope-2.0.0b1-cp310-abi3-macosx_11_0_arm64.whl` |
-| Linux x64 | `labor_scope-2.0.0b1-cp310-abi3-manylinux_2_34_x86_64.whl` |
-| Linux arm64 | `labor_scope-2.0.0b1-cp310-abi3-manylinux_2_34_aarch64.whl` |
+| Windows | `labor_scope-2.0.0b2-cp310-abi3-win_amd64.whl` |
+| macOS with Apple silicon | `labor_scope-2.0.0b2-cp310-abi3-macosx_11_0_arm64.whl` |
+| Linux x64 | `labor_scope-2.0.0b2-cp310-abi3-manylinux_2_34_x86_64.whl` |
+| Linux arm64 | `labor_scope-2.0.0b2-cp310-abi3-manylinux_2_34_aarch64.whl` |
 
 ```sh
-python -m pip install labor_scope-2.0.0b1-cp310-abi3-win_amd64.whl
+python -m pip install labor_scope-2.0.0b2-cp310-abi3-win_amd64.whl
 ```
 
 `cp310-abi3` means that it works with Python 3.10 and everything after it. Those for Linux need glibc 2.34,
@@ -208,7 +208,7 @@ such as Ubuntu 22.04 or Debian 12: for an older system, take the source.
 Windows:
 
 ```sh
-uv add "labor-scope @ https://github.com/Chri5thian/labor-scope-firmware/releases/download/v2.0.0-beta.1/labor_scope-2.0.0b1-cp310-abi3-win_amd64.whl"
+uv add "labor-scope @ https://github.com/Chri5thian/labor-scope-firmware/releases/download/v2.0.0-beta.2/labor_scope-2.0.0b2-cp310-abi3-win_amd64.whl"
 uv run python -c "from labor_scope import find; print(find())"
 ```
 
@@ -243,10 +243,10 @@ it. You can read them first:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.sh \
-    | LABOR_SCOPE_VERSION=v2.0.0-beta.1 LABOR_SCOPE_DIR=~/bin sh
+    | LABOR_SCOPE_VERSION=v2.0.0-beta.2 LABOR_SCOPE_DIR=~/bin sh
 ```
 
-On Windows you can only choose the version: type `$env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.1'` first.
+On Windows you can only choose the version: type `$env:LABOR_SCOPE_VERSION = 'v2.0.0-beta.2'` first.
 
 ## Is it working?
 

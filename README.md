@@ -2,7 +2,7 @@
 
 A rewrite of the firmware (v1.0) of the Labor Scope, the oscilloscope add-on for the
 Erica Synths x Moritz Klein [EDU DIY Labor](https://www.ericasynths.lv/edu-diy-labor/), with programs for the
-computer. The first version is a beta.
+computer. For now it is a beta.
 
 **[The website](https://chri5thian.github.io/labor-scope-firmware/)** has the same pages as here, with a search.
 

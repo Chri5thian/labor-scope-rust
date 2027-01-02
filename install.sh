@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs or updates labor-scope and its plugin for the current user, on macOS and Linux:
 #   curl -fsSL https://raw.githubusercontent.com/Chri5thian/labor-scope-firmware/main/install.sh | sh
-# LABOR_SCOPE_VERSION=v2.0.0-beta.1 takes that version, and LABOR_SCOPE_DIR another folder than ~/.local/bin.
+# LABOR_SCOPE_VERSION=v2.0.0-beta.2 takes that version, and LABOR_SCOPE_DIR another folder than ~/.local/bin.
 set -eu
 
 fail() {
