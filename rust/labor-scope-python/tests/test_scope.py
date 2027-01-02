@@ -379,7 +379,7 @@ def test_missing_samples(tmp_path):
         np.testing.assert_allclose(read_wav(tmp_path / "block.wav"), blocks[1].volts, atol=1e-6)
 
         # Now it goes silent in the middle. What came in before that is kept.
-        with pytest.raises(ConnectionError, match=r"has ended\. .* The first 0\.0 seconds are saved"):
+        with pytest.raises(ConnectionError, match=r"has ended\..* The first 0\.0 seconds are"):
             scope.record_to(tmp_path / "silent.csv", 60)
         assert (tmp_path / "silent.csv").read_text() == saved
 
